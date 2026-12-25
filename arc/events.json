@@ -1,0 +1,16 @@
+{
+  "note": "Real events that can become chapters. status: proposed (found by the workflow), approved (owner OK, ready to draw), used (already a chapter), skipped. Chapter 1 comes from a private repository, so it was added by hand and checked against the GitHub merge record.",
+  "events": [
+    {
+      "id": "jermaine-projects/Main-Website#pr-3",
+      "repo": "jermaine-projects/Main-Website",
+      "kind": "Merged pull request",
+      "ref": "PR #3",
+      "title": "Launch homepage: Creative Signal design, demos, legal, SEO",
+      "date": "2026-11-02",
+      "url": "https://autonomyxsolutions.com",
+      "status": "used",
+      "chapter": "001-launch-night"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "number": 1,
+  "slug": "001-launch-night",
+  "arcType": "Release Arc",
+  "title": "Launch Night",
+  "project": "Autonomyx Solutions website",
+  "projectUrl": "https://autonomyxsolutions.com",
+  "event": {
+    "kind": "Merged pull request",
+    "ref": "PR #3",
+    "summary": "Launch homepage: Creative Signal design, demos, legal, SEO",
+    "date": "2026-11-02",
+    "dateNote": "Merged 2026-11-02 06:47 UTC",
+    "verifiedBy": "GitHub merge record for jermaine-projects/Main-Website (private repository), checked 2026-12-02. The live result is public at the project link.",
+    "sourceUrl": "https://autonomyxsolutions.com"
+  },
+  "narrative": "A homepage had been waiting in a pull request. It carried a new design, interactive demos, legal pages and search settings, all in one release. On November 2, 2026 (UTC) it was merged, and the Autonomyx Solutions website went up at autonomyxsolutions.com.",
+  "alt": "Five pixel-art panels: the character standing outside the shop on a night street, the character coding on his laptop, a terminal showing the merge, a LIVE burst, and the character laughing with a game controller. To be continued.",
+  "panels": [
+    {
+      "type": "street",
+      "sprite": "stand",
+      "at": 0.16,
+      "height": 0.66,
+      "caption": "NOV 2, 2026. A new homepage is waiting in a pull request."
+    },
+    {
+      "type": "scene",
+      "sprite": "code",
+      "at": 0.7,
+      "height": 0.84,
+      "caption": "THE DETAILS",
+      "speech": {
+        "text": "Design, demos, legal pages, search settings. One release.",
+        "w": 165,
+        "at": [
+          0.03,
+          0.2
+        ],
+        "to": [
+          0.56,
+          0.5
+        ]
+      }
+    },
+    {
+      "type": "terminal",
+      "caption": "THE MERGE",
+      "lines": [
+        "$ merge feat/launch-homepage",
+        ">pull request #3 merged",
+        ">site: autonomyxsolutions.com",
+        "=status: live"
+      ]
+    },
+    {
+      "type": "burst",
+      "sfx": "LIVE!"
+    },
+    {
+      "type": "end",
+      "sprite": "game",
+      "at": 0.74,
+      "height": 0.76,
+      "speech": {
+        "text": "We’re open for business.",
+        "at": [
+          0.04,
+          0.05
+        ],
+        "to": [
+          0.6,
+          0.42
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "note": "Public repositories whose releases and merged pull requests may be proposed as Code Arc events. Empty until the owner approves repositories. Private repositories are never read by the workflow.",
+  "repos": []
+}
